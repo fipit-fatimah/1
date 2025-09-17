@@ -17,6 +17,8 @@
     object-fit: contain;
 
   }
+     
+
 </style>
 
 <div id="carouselExampleFade" class="carousel slide carousel-fade mt-5" data-bs-ride="carousel">

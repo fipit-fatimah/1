@@ -55,6 +55,11 @@
       display: block;
       border-radius: 12px 12px 0 0;
     }
+        body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      background-color: #f9f9f9;
+    }
 
     /* Footer styling */
     footer {

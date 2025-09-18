@@ -86,14 +86,14 @@
         <div class="card">
           <img src="https://ruangatas.com/wp-content/uploads/2023/10/Picsart_23-10-12_16-15-19-734-scaled.jpg" alt="Job Pair SMKN 4" class="card-img-top">
           <div class="card-body">
-            <p class="card-text">SMKN 4 Tasikmalaya Gelar Job Fair 2023, Harapkan Angka Pengangguran di Tasikmalaya Berkurang</p>
+            <p class="card-text">SMKN 4 Tasikmalaya Gelar Job Fair 2023, Harapkan Angka Pengangguran di Tasikmalaya Berkurang</p><br>
             <a href="https://ruangatas.com/smkn-4-tasikmalaya-gelar-job-fair-2023-harapkan-angka-pengangguran-di-tasikmalaya-berkurang/" class="btn btn-success">Baca Selengkapnya</a>
           </div>
         </div>
       </div>
     </div>
   </div>
-
+   
   <!-- SECTION GALERI -->
   <div class="container my-5">
      <h2 class="text-center mb-5 fw-bold" style="color: #0d47a1;">Galeri</h2>
@@ -121,6 +121,7 @@
     </div>
   </div>
 <center><a href="/galeri" class="btn btn-primary ">Lihat Selengkapnya</a></center> 
+
 
   <!-- SECTION STATISTIK -->
   <div class="container my-5">

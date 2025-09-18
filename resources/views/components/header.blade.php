@@ -152,6 +152,9 @@
         <li class="nav-item">
             <a class="nav-link  {{ request()->is("galeri") ? "active" : false}}" aria-current="page" href="/galeri">Galeri </a>
         </li>
+        <li class="nav-item">
+            <a class="nav-link  {{ request()->is("kontak") ? "active" : false}}" aria-current="page" href="/kontak">Kontak </a>
+        </li>
     </div>
     </div>
   </nav>

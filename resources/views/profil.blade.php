@@ -56,9 +56,8 @@
 
  <!-- ====== identitas ====== -->
   <div class="row">
-  <div class="container mt-6 pt-6 pb-6">
-         <div class="card-header text-center">
-            <h5>Identitas Sekolah Menengah Kejuruan Negeri 4 Tasikmalaya</h5><br>
+ <div class="container mt-1 pt-1 pb-1">
+     <center> <h2>Identitas Sekolah </h2> </center><br>
          </div>
          <div class="card-body">
             <table class="table table-bordered table-striped">

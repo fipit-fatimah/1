@@ -25,7 +25,7 @@
 
     .navbar-dark-blue .nav-link:hover,
     .navbar-dark-blue .nav-link:focus {
-      color: #ffca28 !important;
+      color: #ffffff !important;
     }
 
     /* Hover pada brand */
@@ -69,10 +69,10 @@
     }
 
     footer h5 {
-      border-bottom: 3px solid #ffca28;
+      border-bottom: 3px solid #ffffff;
       padding-bottom: 8px;
       margin-bottom: 20px;
-      color: #ffca28;
+      color: #ffffff;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
@@ -84,7 +84,7 @@
     }
 
     footer a:hover {
-      color: #ffca28 !important;
+      color: #ffffff !important;
       text-decoration: underline;
     }
 
@@ -102,7 +102,7 @@
     }
 
     footer ul.list-unstyled.d-flex li a:hover {
-      background-color: #ffca28;
+      background-color: #ffffff;
       color: #0d47a1;
       box-shadow: 0 4px 12px rgb(255 202 40 / 0.6);
     }

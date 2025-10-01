@@ -22,7 +22,7 @@
           <div class="ratio ratio-4x3 rounded overflow-hidden shadow-sm">
             <iframe
               src="https://www.google.com/maps?q=SMKN%204%20Tasikmalaya&output=embed"
-              style="border:0;"
+              style="max-width: 80%; height: auto;"
               allowfullscreen=""
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"></iframe>

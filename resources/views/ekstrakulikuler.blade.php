@@ -1,28 +1,22 @@
-
 <x-header/>
-  <!-- SECTION EKSTRAKULIKULER -->
-  <section class="py-5 bg-light">
-    <div class="container">
-      <h2 class="text-center mb-5 fw-bold" style="color: #0d47a1;">Ekstrakurikuler</h2>
-      <div class="row g-4 justify-content-center">
+<!-- SECTION EKSTRAKULIKULER -->
+<section class="container my-5">
+  <h2 class="text-center mb-5 fw-bold" style="color: #0d47a1;">Ekstrakurikuler</h2>
 
-        @foreach ( $data as $item)
-        
-        <!-- Tari Tradisional -->
-        <div class="col-md-4 col-sm-6">
-          <div class="card h-100 shadow-sm">
-            <img src="{{ $item->foto }}" class="card-img-top" alt="Tari Tradisional" />
-            <div class="card-body">
-              <h5 class="card-title">  {{ $item->nama_eskul }} </h5>
-            </div>
+  <div class="d-flex flex-wrap justify-content-center gap-3">
+    @foreach ($data as $item)
+      <div style="flex: 0 0 calc(20% - 12px);"> <!-- 100% / 5 = 20% -->
+        <div class="card h-100 shadow-sm text-center">
+          <img src="{{ $item->foto }}" 
+               class="card-img-top rounded-3 mx-auto mt-3"
+               style="width: 120px; height: 120px; object-fit: cover;" 
+               alt="{{ $item->nama_eskul }}">
+          <div class="card-body">
+            <h6 class="card-title fw-semibold">{{ $item->nama_eskul }}</h6>
           </div>
         </div>
-
-        @endforeach
-      
-        
       </div>
-    </div>
-  </section>
-
+    @endforeach
+  </div>
+</section>
 <x-footer/>

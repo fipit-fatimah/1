@@ -2,16 +2,18 @@
 
 <div class="kontak-container my-5" 
      style="max-width:600px;margin:auto;background:#fff;padding:30px;border-radius:8px;box-shadow:0 0 10px rgba(0,0,0,0.1);font-family:Arial,sans-serif;">
-  
+
   <h2 style="text-align:center;color:#333;">Kontak Kami</h2>
 
-  <div class="info" style="margin-bottom:20px;">
-    <p><strong>Nama:</strong> SMK NEGERI 4 TASIKMALAYA</p>
-    <p><strong>Email:</strong> info@smkn4-tsm.sch.id</p>
-    <p><strong>Telp / Faks:</strong> (0265) 7528981</p>
-  </div>
+  <!-- Notifikasi sukses -->
+  @if(session('success'))
+    <div style="margin:10px 0;padding:10px;background:#d4edda;color:#155724;border:1px solid #c3e6cb;border-radius:5px;">
+      {{ session('success') }}
+    </div>
+  @endif
 
-  <form action="#" method="post">
+  <form action="{{ route('kontak.store') }}" method="post">
+    @csrf
     <label for="nama" style="display:block;margin-top:15px;">Nama Anda:</label>
     <input type="text" id="nama" name="nama" required 
            style="width:100%;padding:10px;margin-top:5px;border:1px solid #ccc;border-radius:5px;">
